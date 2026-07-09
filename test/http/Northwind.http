@@ -1,0 +1,1275 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Products
+# @name Products_GET
+GET {{server}}/odata/v4/northwind/Products
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products
+# @name Products_POST
+POST {{server}}/odata/v4/northwind/Products
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 30713949,
+  "ProductName": "ProductName-30713949",
+  "SupplierID": 93,
+  "CategoryID": 74,
+  "QuantityPerUnit": "tityPerUnit-30713949",
+  "UnitPrice": 51753686762900.09,
+  "UnitsInStock": 6,
+  "UnitsOnOrder": 64,
+  "ReorderLevel": 65,
+  "Discontinued": false,
+  "Category": {
+    "CategoryID": 26920285
+  },
+  "Supplier": {
+    "SupplierID": 5327872
+  }
+}
+
+
+### Products
+# @name Products_PATCH
+PATCH {{server}}/odata/v4/northwind/Products/30713949
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 30713949,
+  "ProductName": "ProductName-30713949",
+  "SupplierID": 93,
+  "CategoryID": 74,
+  "QuantityPerUnit": "tityPerUnit-30713949",
+  "UnitPrice": 51753686762900.09,
+  "UnitsInStock": 6,
+  "UnitsOnOrder": 64,
+  "ReorderLevel": 65,
+  "Discontinued": false,
+  "Category": {
+    "CategoryID": 26920285
+  },
+  "Supplier": {
+    "SupplierID": 5327872
+  }
+}
+
+
+### Products
+# @name Products_DELETE
+DELETE {{server}}/odata/v4/northwind/Products/30713949
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Categories
+# @name Categories_GET
+GET {{server}}/odata/v4/northwind/Categories
+Authorization: Basic {{username}}:{{password}}
+
+
+### Categories
+# @name Categories_POST
+POST {{server}}/odata/v4/northwind/Categories
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryID": 26920285,
+  "CategoryName": "ryName-26920285",
+  "Description": "Description-26920285"
+}
+
+
+### Categories
+# @name Categories_PATCH
+PATCH {{server}}/odata/v4/northwind/Categories/26920285
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryID": 26920285,
+  "CategoryName": "ryName-26920285",
+  "Description": "Description-26920285"
+}
+
+
+### Categories
+# @name Categories_DELETE
+DELETE {{server}}/odata/v4/northwind/Categories/26920285
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Order_Details
+# @name Order_Details_GET
+GET {{server}}/odata/v4/northwind/Order_Details
+Authorization: Basic {{username}}:{{password}}
+
+
+### Order_Details
+# @name Order_Details_POST
+POST {{server}}/odata/v4/northwind/Order_Details
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 587839,
+  "ProductID": 587839,
+  "UnitPrice": 853143383225327.8,
+  "Quantity": 25,
+  "Discount": 3.699536864356053,
+  "Order": {
+    "OrderID": 27557204
+  },
+  "Product": {
+    "ProductID": 30713949
+  }
+}
+
+
+### Order_Details
+# @name Order_Details_PATCH
+PATCH {{server}}/odata/v4/northwind/Order_Details(OrderID=587839,ProductID=587839)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 587839,
+  "ProductID": 587839,
+  "UnitPrice": 853143383225327.8,
+  "Quantity": 25,
+  "Discount": 3.699536864356053,
+  "Order": {
+    "OrderID": 27557204
+  },
+  "Product": {
+    "ProductID": 30713949
+  }
+}
+
+
+### Order_Details
+# @name Order_Details_DELETE
+DELETE {{server}}/odata/v4/northwind/Order_Details(OrderID=587839,ProductID=587839)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders
+# @name Orders_GET
+GET {{server}}/odata/v4/northwind/Orders
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders
+# @name Orders_POST
+POST {{server}}/odata/v4/northwind/Orders
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 27557204,
+  "CustomerID": "57204",
+  "EmployeeID": 95,
+  "OrderDate": "2021-07-30T00:00:00.000Z",
+  "RequiredDate": "2007-07-25T00:00:00.000Z",
+  "ShippedDate": "2019-08-03T00:00:00.000Z",
+  "ShipVia": 62,
+  "Freight": 709267672663768.9,
+  "ShipName": "ShipName-27557204",
+  "ShipAddress": "ShipAddress-27557204",
+  "ShipCity": "ipCity-27557204",
+  "ShipRegion": "Region-27557204",
+  "ShipPostalCode": "e-27557204",
+  "ShipCountry": "ountry-27557204",
+  "Customer": {
+    "CustomerID": "06240"
+  },
+  "Employee": {
+    "EmployeeID": 5887856
+  },
+  "Shipper": {
+    "ShipperID": 22369439
+  }
+}
+
+
+### Orders
+# @name Orders_PATCH
+PATCH {{server}}/odata/v4/northwind/Orders/27557204
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 27557204,
+  "CustomerID": "57204",
+  "EmployeeID": 95,
+  "OrderDate": "2021-07-30T00:00:00.000Z",
+  "RequiredDate": "2007-07-25T00:00:00.000Z",
+  "ShippedDate": "2019-08-03T00:00:00.000Z",
+  "ShipVia": 62,
+  "Freight": 709267672663768.9,
+  "ShipName": "ShipName-27557204",
+  "ShipAddress": "ShipAddress-27557204",
+  "ShipCity": "ipCity-27557204",
+  "ShipRegion": "Region-27557204",
+  "ShipPostalCode": "e-27557204",
+  "ShipCountry": "ountry-27557204",
+  "Customer": {
+    "CustomerID": "06240"
+  },
+  "Employee": {
+    "EmployeeID": 5887856
+  },
+  "Shipper": {
+    "ShipperID": 22369439
+  }
+}
+
+
+### Orders
+# @name Orders_DELETE
+DELETE {{server}}/odata/v4/northwind/Orders/27557204
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Customers
+# @name Customers_GET
+GET {{server}}/odata/v4/northwind/Customers
+Authorization: Basic {{username}}:{{password}}
+
+
+### Customers
+# @name Customers_POST
+POST {{server}}/odata/v4/northwind/Customers
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CustomerID": "06240",
+  "CompanyName": "CompanyName-15506240",
+  "ContactName": "ContactName-15506240",
+  "ContactTitle": "ContactTitle-15506240",
+  "Address": "Address-15506240",
+  "City": "City-15506240",
+  "Region": "Region-15506240",
+  "PostalCode": "e-15506240",
+  "Country": "ountry-15506240",
+  "Phone": "Phone-15506240",
+  "Fax": "Fax-15506240"
+}
+
+
+### Customers
+# @name Customers_PATCH
+PATCH {{server}}/odata/v4/northwind/Customers/06240
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CustomerID": "06240",
+  "CompanyName": "CompanyName-15506240",
+  "ContactName": "ContactName-15506240",
+  "ContactTitle": "ContactTitle-15506240",
+  "Address": "Address-15506240",
+  "City": "City-15506240",
+  "Region": "Region-15506240",
+  "PostalCode": "e-15506240",
+  "Country": "ountry-15506240",
+  "Phone": "Phone-15506240",
+  "Fax": "Fax-15506240"
+}
+
+
+### Customers
+# @name Customers_DELETE
+DELETE {{server}}/odata/v4/northwind/Customers/06240
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### CustomerDemographics
+# @name CustomerDemographics_GET
+GET {{server}}/odata/v4/northwind/CustomerDemographics
+Authorization: Basic {{username}}:{{password}}
+
+
+### CustomerDemographics
+# @name CustomerDemographics_POST
+POST {{server}}/odata/v4/northwind/CustomerDemographics
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CustomerTypeID": "s-23325070",
+  "CustomerDesc": "CustomerDesc-23325070"
+}
+
+
+### CustomerDemographics
+# @name CustomerDemographics_PATCH
+PATCH {{server}}/odata/v4/northwind/CustomerDemographics/s-23325070
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CustomerTypeID": "s-23325070",
+  "CustomerDesc": "CustomerDesc-23325070"
+}
+
+
+### CustomerDemographics
+# @name CustomerDemographics_DELETE
+DELETE {{server}}/odata/v4/northwind/CustomerDemographics/s-23325070
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Employees
+# @name Employees_GET
+GET {{server}}/odata/v4/northwind/Employees
+Authorization: Basic {{username}}:{{password}}
+
+
+### Employees
+# @name Employees_POST
+POST {{server}}/odata/v4/northwind/Employees
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "EmployeeID": 5887856,
+  "LastName": "LastName-5887856",
+  "FirstName": "me-5887856",
+  "Title": "Title-5887856",
+  "TitleOfCourtesy": "TitleOfCourtesy-5887856",
+  "BirthDate": "2014-12-27T00:00:00.000Z",
+  "HireDate": "2010-04-18T00:00:00.000Z",
+  "Address": "Address-5887856",
+  "City": "City-5887856",
+  "Region": "Region-5887856",
+  "PostalCode": "de-5887856",
+  "Country": "Country-5887856",
+  "HomePhone": "HomePhone-5887856",
+  "Extension": "7856",
+  "Notes": "Notes-5887856",
+  "ReportsTo": 76,
+  "PhotoPath": "PhotoPath-5887856",
+  "Employee1": {
+    "EmployeeID": 5887856
+  }
+}
+
+
+### Employees
+# @name Employees_PATCH
+PATCH {{server}}/odata/v4/northwind/Employees/5887856
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "EmployeeID": 5887856,
+  "LastName": "LastName-5887856",
+  "FirstName": "me-5887856",
+  "Title": "Title-5887856",
+  "TitleOfCourtesy": "TitleOfCourtesy-5887856",
+  "BirthDate": "2014-12-27T00:00:00.000Z",
+  "HireDate": "2010-04-18T00:00:00.000Z",
+  "Address": "Address-5887856",
+  "City": "City-5887856",
+  "Region": "Region-5887856",
+  "PostalCode": "de-5887856",
+  "Country": "Country-5887856",
+  "HomePhone": "HomePhone-5887856",
+  "Extension": "7856",
+  "Notes": "Notes-5887856",
+  "ReportsTo": 76,
+  "PhotoPath": "PhotoPath-5887856",
+  "Employee1": {
+    "EmployeeID": 5887856
+  }
+}
+
+
+### Employees
+# @name Employees_DELETE
+DELETE {{server}}/odata/v4/northwind/Employees/5887856
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Territories
+# @name Territories_GET
+GET {{server}}/odata/v4/northwind/Territories
+Authorization: Basic {{username}}:{{password}}
+
+
+### Territories
+# @name Territories_POST
+POST {{server}}/odata/v4/northwind/Territories
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "TerritoryID": "Territories-8093594",
+  "TerritoryDescription": "TerritoryDescription-8093594",
+  "RegionID": 96,
+  "Region": {
+    "RegionID": 21726394
+  }
+}
+
+
+### Territories
+# @name Territories_PATCH
+PATCH {{server}}/odata/v4/northwind/Territories/Territories-8093594
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "TerritoryID": "Territories-8093594",
+  "TerritoryDescription": "TerritoryDescription-8093594",
+  "RegionID": 96,
+  "Region": {
+    "RegionID": 21726394
+  }
+}
+
+
+### Territories
+# @name Territories_DELETE
+DELETE {{server}}/odata/v4/northwind/Territories/Territories-8093594
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Regions
+# @name Regions_GET
+GET {{server}}/odata/v4/northwind/Regions
+Authorization: Basic {{username}}:{{password}}
+
+
+### Regions
+# @name Regions_POST
+POST {{server}}/odata/v4/northwind/Regions
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "RegionID": 21726394,
+  "RegionDescription": "RegionDescription-21726394"
+}
+
+
+### Regions
+# @name Regions_PATCH
+PATCH {{server}}/odata/v4/northwind/Regions/21726394
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "RegionID": 21726394,
+  "RegionDescription": "RegionDescription-21726394"
+}
+
+
+### Regions
+# @name Regions_DELETE
+DELETE {{server}}/odata/v4/northwind/Regions/21726394
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Shippers
+# @name Shippers_GET
+GET {{server}}/odata/v4/northwind/Shippers
+Authorization: Basic {{username}}:{{password}}
+
+
+### Shippers
+# @name Shippers_POST
+POST {{server}}/odata/v4/northwind/Shippers
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ShipperID": 22369439,
+  "CompanyName": "CompanyName-22369439",
+  "Phone": "Phone-22369439"
+}
+
+
+### Shippers
+# @name Shippers_PATCH
+PATCH {{server}}/odata/v4/northwind/Shippers/22369439
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ShipperID": 22369439,
+  "CompanyName": "CompanyName-22369439",
+  "Phone": "Phone-22369439"
+}
+
+
+### Shippers
+# @name Shippers_DELETE
+DELETE {{server}}/odata/v4/northwind/Shippers/22369439
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Suppliers
+# @name Suppliers_GET
+GET {{server}}/odata/v4/northwind/Suppliers
+Authorization: Basic {{username}}:{{password}}
+
+
+### Suppliers
+# @name Suppliers_POST
+POST {{server}}/odata/v4/northwind/Suppliers
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SupplierID": 5327872,
+  "CompanyName": "CompanyName-5327872",
+  "ContactName": "ContactName-5327872",
+  "ContactTitle": "ContactTitle-5327872",
+  "Address": "Address-5327872",
+  "City": "City-5327872",
+  "Region": "Region-5327872",
+  "PostalCode": "de-5327872",
+  "Country": "Country-5327872",
+  "Phone": "Phone-5327872",
+  "Fax": "Fax-5327872",
+  "HomePage": "HomePage-5327872"
+}
+
+
+### Suppliers
+# @name Suppliers_PATCH
+PATCH {{server}}/odata/v4/northwind/Suppliers/5327872
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SupplierID": 5327872,
+  "CompanyName": "CompanyName-5327872",
+  "ContactName": "ContactName-5327872",
+  "ContactTitle": "ContactTitle-5327872",
+  "Address": "Address-5327872",
+  "City": "City-5327872",
+  "Region": "Region-5327872",
+  "PostalCode": "de-5327872",
+  "Country": "Country-5327872",
+  "Phone": "Phone-5327872",
+  "Fax": "Fax-5327872",
+  "HomePage": "HomePage-5327872"
+}
+
+
+### Suppliers
+# @name Suppliers_DELETE
+DELETE {{server}}/odata/v4/northwind/Suppliers/5327872
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Alphabetical_list_of_products
+# @name Alphabetical_list_of_products_GET
+GET {{server}}/odata/v4/northwind/Alphabetical_list_of_products
+Authorization: Basic {{username}}:{{password}}
+
+
+### Alphabetical_list_of_products
+# @name Alphabetical_list_of_products_POST
+POST {{server}}/odata/v4/northwind/Alphabetical_list_of_products
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "oducts-18247168",
+  "Discontinued": true,
+  "ProductID": 18247168,
+  "ProductName": "Alphabetical_list_of_products-18247168",
+  "SupplierID": 18,
+  "CategoryID": 47,
+  "QuantityPerUnit": "tityPerUnit-18247168",
+  "UnitPrice": 5633541388334.454,
+  "UnitsInStock": 92,
+  "UnitsOnOrder": 18,
+  "ReorderLevel": 60
+}
+
+
+### Alphabetical_list_of_products
+# @name Alphabetical_list_of_products_PATCH
+PATCH {{server}}/odata/v4/northwind/Alphabetical_list_of_products(CategoryName='oducts-18247168',Discontinued=true,ProductID=18247168,ProductName='Alphabetical_list_of_products-18247168')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "oducts-18247168",
+  "Discontinued": true,
+  "ProductID": 18247168,
+  "ProductName": "Alphabetical_list_of_products-18247168",
+  "SupplierID": 18,
+  "CategoryID": 47,
+  "QuantityPerUnit": "tityPerUnit-18247168",
+  "UnitPrice": 5633541388334.454,
+  "UnitsInStock": 92,
+  "UnitsOnOrder": 18,
+  "ReorderLevel": 60
+}
+
+
+### Alphabetical_list_of_products
+# @name Alphabetical_list_of_products_DELETE
+DELETE {{server}}/odata/v4/northwind/Alphabetical_list_of_products(CategoryName='oducts-18247168',Discontinued=true,ProductID=18247168,ProductName='Alphabetical_list_of_products-18247168')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Category_Sales_for_1997
+# @name Category_Sales_for_1997_GET
+GET {{server}}/odata/v4/northwind/Category_Sales_for_1997
+Authorization: Basic {{username}}:{{password}}
+
+
+### Category_Sales_for_1997
+# @name Category_Sales_for_1997_POST
+POST {{server}}/odata/v4/northwind/Category_Sales_for_1997
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "or_1997-1747545",
+  "CategorySales": 842066383572890.2
+}
+
+
+### Category_Sales_for_1997
+# @name Category_Sales_for_1997_PATCH
+PATCH {{server}}/odata/v4/northwind/Category_Sales_for_1997/or_1997-1747545
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "or_1997-1747545",
+  "CategorySales": 842066383572890.2
+}
+
+
+### Category_Sales_for_1997
+# @name Category_Sales_for_1997_DELETE
+DELETE {{server}}/odata/v4/northwind/Category_Sales_for_1997/or_1997-1747545
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Current_Product_Lists
+# @name Current_Product_Lists_GET
+GET {{server}}/odata/v4/northwind/Current_Product_Lists
+Authorization: Basic {{username}}:{{password}}
+
+
+### Current_Product_Lists
+# @name Current_Product_Lists_POST
+POST {{server}}/odata/v4/northwind/Current_Product_Lists
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 26479791,
+  "ProductName": "Current_Product_Lists-26479791"
+}
+
+
+### Current_Product_Lists
+# @name Current_Product_Lists_PATCH
+PATCH {{server}}/odata/v4/northwind/Current_Product_Lists(ProductID=26479791,ProductName='Current_Product_Lists-26479791')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 26479791,
+  "ProductName": "Current_Product_Lists-26479791"
+}
+
+
+### Current_Product_Lists
+# @name Current_Product_Lists_DELETE
+DELETE {{server}}/odata/v4/northwind/Current_Product_Lists(ProductID=26479791,ProductName='Current_Product_Lists-26479791')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Customer_and_Suppliers_by_Cities
+# @name Customer_and_Suppliers_by_Cities_GET
+GET {{server}}/odata/v4/northwind/Customer_and_Suppliers_by_Cities
+Authorization: Basic {{username}}:{{password}}
+
+
+### Customer_and_Suppliers_by_Cities
+# @name Customer_and_Suppliers_by_Cities_POST
+POST {{server}}/odata/v4/northwind/Customer_and_Suppliers_by_Cities
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CompanyName": "ustomer_and_Suppliers_by_Cities-27383859",
+  "Relationship": "-27383859",
+  "City": "City-27383859",
+  "ContactName": "ContactName-27383859"
+}
+
+
+### Customer_and_Suppliers_by_Cities
+# @name Customer_and_Suppliers_by_Cities_PATCH
+PATCH {{server}}/odata/v4/northwind/Customer_and_Suppliers_by_Cities(CompanyName='ustomer_and_Suppliers_by_Cities-27383859',Relationship='-27383859')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CompanyName": "ustomer_and_Suppliers_by_Cities-27383859",
+  "Relationship": "-27383859",
+  "City": "City-27383859",
+  "ContactName": "ContactName-27383859"
+}
+
+
+### Customer_and_Suppliers_by_Cities
+# @name Customer_and_Suppliers_by_Cities_DELETE
+DELETE {{server}}/odata/v4/northwind/Customer_and_Suppliers_by_Cities(CompanyName='ustomer_and_Suppliers_by_Cities-27383859',Relationship='-27383859')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Invoices
+# @name Invoices_GET
+GET {{server}}/odata/v4/northwind/Invoices
+Authorization: Basic {{username}}:{{password}}
+
+
+### Invoices
+# @name Invoices_POST
+POST {{server}}/odata/v4/northwind/Invoices
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CustomerName": "Invoices-14558256",
+  "Discount": 0.17661365781235977,
+  "OrderID": 14558256,
+  "ProductID": 14558256,
+  "ProductName": "Invoices-14558256",
+  "Quantity": 14558256,
+  "Salesperson": "Invoices-14558256",
+  "ShipperName": "Invoices-14558256",
+  "UnitPrice": 115581648695419.6,
+  "ShipName": "ShipName-14558256",
+  "ShipAddress": "ShipAddress-14558256",
+  "ShipCity": "ipCity-14558256",
+  "ShipRegion": "Region-14558256",
+  "ShipPostalCode": "e-14558256",
+  "ShipCountry": "ountry-14558256",
+  "CustomerID": "58256",
+  "Address": "Address-14558256",
+  "City": "City-14558256",
+  "Region": "Region-14558256",
+  "PostalCode": "e-14558256",
+  "Country": "ountry-14558256",
+  "OrderDate": "2008-01-12T00:00:00.000Z",
+  "RequiredDate": "2012-08-04T00:00:00.000Z",
+  "ShippedDate": "2007-01-27T00:00:00.000Z",
+  "ExtendedPrice": 269713571167184.97,
+  "Freight": 381310366340533.6
+}
+
+
+### Invoices
+# @name Invoices_PATCH
+PATCH {{server}}/odata/v4/northwind/Invoices(CustomerName='Invoices-14558256',Discount=0.17661365781235977,OrderID=14558256,ProductID=14558256,ProductName='Invoices-14558256',Quantity=14558256,Salesperson='Invoices-14558256',ShipperName='Invoices-14558256',UnitPrice=115581648695419.6)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CustomerName": "Invoices-14558256",
+  "Discount": 0.17661365781235977,
+  "OrderID": 14558256,
+  "ProductID": 14558256,
+  "ProductName": "Invoices-14558256",
+  "Quantity": 14558256,
+  "Salesperson": "Invoices-14558256",
+  "ShipperName": "Invoices-14558256",
+  "UnitPrice": 115581648695419.6,
+  "ShipName": "ShipName-14558256",
+  "ShipAddress": "ShipAddress-14558256",
+  "ShipCity": "ipCity-14558256",
+  "ShipRegion": "Region-14558256",
+  "ShipPostalCode": "e-14558256",
+  "ShipCountry": "ountry-14558256",
+  "CustomerID": "58256",
+  "Address": "Address-14558256",
+  "City": "City-14558256",
+  "Region": "Region-14558256",
+  "PostalCode": "e-14558256",
+  "Country": "ountry-14558256",
+  "OrderDate": "2008-01-12T00:00:00.000Z",
+  "RequiredDate": "2012-08-04T00:00:00.000Z",
+  "ShippedDate": "2007-01-27T00:00:00.000Z",
+  "ExtendedPrice": 269713571167184.97,
+  "Freight": 381310366340533.6
+}
+
+
+### Invoices
+# @name Invoices_DELETE
+DELETE {{server}}/odata/v4/northwind/Invoices(CustomerName='Invoices-14558256',Discount=0.17661365781235977,OrderID=14558256,ProductID=14558256,ProductName='Invoices-14558256',Quantity=14558256,Salesperson='Invoices-14558256',ShipperName='Invoices-14558256',UnitPrice=115581648695419.6)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Order_Details_Extendeds
+# @name Order_Details_Extendeds_GET
+GET {{server}}/odata/v4/northwind/Order_Details_Extendeds
+Authorization: Basic {{username}}:{{password}}
+
+
+### Order_Details_Extendeds
+# @name Order_Details_Extendeds_POST
+POST {{server}}/odata/v4/northwind/Order_Details_Extendeds
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "Discount": 82.98453919255961,
+  "OrderID": 13603660,
+  "ProductID": 13603660,
+  "ProductName": "Order_Details_Extendeds-13603660",
+  "Quantity": 13603660,
+  "UnitPrice": 440109024630618.5,
+  "ExtendedPrice": 409584255477761.4
+}
+
+
+### Order_Details_Extendeds
+# @name Order_Details_Extendeds_PATCH
+PATCH {{server}}/odata/v4/northwind/Order_Details_Extendeds(Discount=82.98453919255961,OrderID=13603660,ProductID=13603660,ProductName='Order_Details_Extendeds-13603660',Quantity=13603660,UnitPrice=440109024630618.5)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "Discount": 82.98453919255961,
+  "OrderID": 13603660,
+  "ProductID": 13603660,
+  "ProductName": "Order_Details_Extendeds-13603660",
+  "Quantity": 13603660,
+  "UnitPrice": 440109024630618.5,
+  "ExtendedPrice": 409584255477761.4
+}
+
+
+### Order_Details_Extendeds
+# @name Order_Details_Extendeds_DELETE
+DELETE {{server}}/odata/v4/northwind/Order_Details_Extendeds(Discount=82.98453919255961,OrderID=13603660,ProductID=13603660,ProductName='Order_Details_Extendeds-13603660',Quantity=13603660,UnitPrice=440109024630618.5)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Order_Subtotals
+# @name Order_Subtotals_GET
+GET {{server}}/odata/v4/northwind/Order_Subtotals
+Authorization: Basic {{username}}:{{password}}
+
+
+### Order_Subtotals
+# @name Order_Subtotals_POST
+POST {{server}}/odata/v4/northwind/Order_Subtotals
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 29512865,
+  "Subtotal": 261006757014476.75
+}
+
+
+### Order_Subtotals
+# @name Order_Subtotals_PATCH
+PATCH {{server}}/odata/v4/northwind/Order_Subtotals/29512865
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 29512865,
+  "Subtotal": 261006757014476.75
+}
+
+
+### Order_Subtotals
+# @name Order_Subtotals_DELETE
+DELETE {{server}}/odata/v4/northwind/Order_Subtotals/29512865
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders_Qries
+# @name Orders_Qries_GET
+GET {{server}}/odata/v4/northwind/Orders_Qries
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders_Qries
+# @name Orders_Qries_POST
+POST {{server}}/odata/v4/northwind/Orders_Qries
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CompanyName": "Orders_Qries-20313112",
+  "OrderID": 20313112,
+  "CustomerID": "13112",
+  "EmployeeID": 68,
+  "OrderDate": "2010-07-06T00:00:00.000Z",
+  "RequiredDate": "2022-11-06T00:00:00.000Z",
+  "ShippedDate": "2021-03-29T00:00:00.000Z",
+  "ShipVia": 47,
+  "Freight": 630338267396099,
+  "ShipName": "ShipName-20313112",
+  "ShipAddress": "ShipAddress-20313112",
+  "ShipCity": "ipCity-20313112",
+  "ShipRegion": "Region-20313112",
+  "ShipPostalCode": "e-20313112",
+  "ShipCountry": "ountry-20313112",
+  "Address": "Address-20313112",
+  "City": "City-20313112",
+  "Region": "Region-20313112",
+  "PostalCode": "e-20313112",
+  "Country": "ountry-20313112"
+}
+
+
+### Orders_Qries
+# @name Orders_Qries_PATCH
+PATCH {{server}}/odata/v4/northwind/Orders_Qries(CompanyName='Orders_Qries-20313112',OrderID=20313112)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CompanyName": "Orders_Qries-20313112",
+  "OrderID": 20313112,
+  "CustomerID": "13112",
+  "EmployeeID": 68,
+  "OrderDate": "2010-07-06T00:00:00.000Z",
+  "RequiredDate": "2022-11-06T00:00:00.000Z",
+  "ShippedDate": "2021-03-29T00:00:00.000Z",
+  "ShipVia": 47,
+  "Freight": 630338267396099,
+  "ShipName": "ShipName-20313112",
+  "ShipAddress": "ShipAddress-20313112",
+  "ShipCity": "ipCity-20313112",
+  "ShipRegion": "Region-20313112",
+  "ShipPostalCode": "e-20313112",
+  "ShipCountry": "ountry-20313112",
+  "Address": "Address-20313112",
+  "City": "City-20313112",
+  "Region": "Region-20313112",
+  "PostalCode": "e-20313112",
+  "Country": "ountry-20313112"
+}
+
+
+### Orders_Qries
+# @name Orders_Qries_DELETE
+DELETE {{server}}/odata/v4/northwind/Orders_Qries(CompanyName='Orders_Qries-20313112',OrderID=20313112)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Product_Sales_for_1997
+# @name Product_Sales_for_1997_GET
+GET {{server}}/odata/v4/northwind/Product_Sales_for_1997
+Authorization: Basic {{username}}:{{password}}
+
+
+### Product_Sales_for_1997
+# @name Product_Sales_for_1997_POST
+POST {{server}}/odata/v4/northwind/Product_Sales_for_1997
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "r_1997-14895398",
+  "ProductName": "Product_Sales_for_1997-14895398",
+  "ProductSales": 209502129497464.1
+}
+
+
+### Product_Sales_for_1997
+# @name Product_Sales_for_1997_PATCH
+PATCH {{server}}/odata/v4/northwind/Product_Sales_for_1997(CategoryName='r_1997-14895398',ProductName='Product_Sales_for_1997-14895398')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "r_1997-14895398",
+  "ProductName": "Product_Sales_for_1997-14895398",
+  "ProductSales": 209502129497464.1
+}
+
+
+### Product_Sales_for_1997
+# @name Product_Sales_for_1997_DELETE
+DELETE {{server}}/odata/v4/northwind/Product_Sales_for_1997(CategoryName='r_1997-14895398',ProductName='Product_Sales_for_1997-14895398')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products_Above_Average_Prices
+# @name Products_Above_Average_Prices_GET
+GET {{server}}/odata/v4/northwind/Products_Above_Average_Prices
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products_Above_Average_Prices
+# @name Products_Above_Average_Prices_POST
+POST {{server}}/odata/v4/northwind/Products_Above_Average_Prices
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductName": "Products_Above_Average_Prices-22341532",
+  "UnitPrice": 178828063268223.12
+}
+
+
+### Products_Above_Average_Prices
+# @name Products_Above_Average_Prices_PATCH
+PATCH {{server}}/odata/v4/northwind/Products_Above_Average_Prices/Products_Above_Average_Prices-22341532
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductName": "Products_Above_Average_Prices-22341532",
+  "UnitPrice": 178828063268223.12
+}
+
+
+### Products_Above_Average_Prices
+# @name Products_Above_Average_Prices_DELETE
+DELETE {{server}}/odata/v4/northwind/Products_Above_Average_Prices/Products_Above_Average_Prices-22341532
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products_by_Categories
+# @name Products_by_Categories_GET
+GET {{server}}/odata/v4/northwind/Products_by_Categories
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products_by_Categories
+# @name Products_by_Categories_POST
+POST {{server}}/odata/v4/northwind/Products_by_Categories
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "gories-25709078",
+  "Discontinued": true,
+  "ProductName": "Products_by_Categories-25709078",
+  "QuantityPerUnit": "tityPerUnit-25709078",
+  "UnitsInStock": 63
+}
+
+
+### Products_by_Categories
+# @name Products_by_Categories_PATCH
+PATCH {{server}}/odata/v4/northwind/Products_by_Categories(CategoryName='gories-25709078',Discontinued=true,ProductName='Products_by_Categories-25709078')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryName": "gories-25709078",
+  "Discontinued": true,
+  "ProductName": "Products_by_Categories-25709078",
+  "QuantityPerUnit": "tityPerUnit-25709078",
+  "UnitsInStock": 63
+}
+
+
+### Products_by_Categories
+# @name Products_by_Categories_DELETE
+DELETE {{server}}/odata/v4/northwind/Products_by_Categories(CategoryName='gories-25709078',Discontinued=true,ProductName='Products_by_Categories-25709078')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Sales_by_Categories
+# @name Sales_by_Categories_GET
+GET {{server}}/odata/v4/northwind/Sales_by_Categories
+Authorization: Basic {{username}}:{{password}}
+
+
+### Sales_by_Categories
+# @name Sales_by_Categories_POST
+POST {{server}}/odata/v4/northwind/Sales_by_Categories
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryID": 6939406,
+  "CategoryName": "egories-6939406",
+  "ProductName": "Sales_by_Categories-6939406",
+  "ProductSales": 470049036410737.4
+}
+
+
+### Sales_by_Categories
+# @name Sales_by_Categories_PATCH
+PATCH {{server}}/odata/v4/northwind/Sales_by_Categories(CategoryID=6939406,CategoryName='egories-6939406',ProductName='Sales_by_Categories-6939406')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryID": 6939406,
+  "CategoryName": "egories-6939406",
+  "ProductName": "Sales_by_Categories-6939406",
+  "ProductSales": 470049036410737.4
+}
+
+
+### Sales_by_Categories
+# @name Sales_by_Categories_DELETE
+DELETE {{server}}/odata/v4/northwind/Sales_by_Categories(CategoryID=6939406,CategoryName='egories-6939406',ProductName='Sales_by_Categories-6939406')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Sales_Totals_by_Amounts
+# @name Sales_Totals_by_Amounts_GET
+GET {{server}}/odata/v4/northwind/Sales_Totals_by_Amounts
+Authorization: Basic {{username}}:{{password}}
+
+
+### Sales_Totals_by_Amounts
+# @name Sales_Totals_by_Amounts_POST
+POST {{server}}/odata/v4/northwind/Sales_Totals_by_Amounts
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CompanyName": "Sales_Totals_by_Amounts-29251037",
+  "OrderID": 29251037,
+  "SaleAmount": 741548035704911.6,
+  "ShippedDate": "2010-03-10T00:00:00.000Z"
+}
+
+
+### Sales_Totals_by_Amounts
+# @name Sales_Totals_by_Amounts_PATCH
+PATCH {{server}}/odata/v4/northwind/Sales_Totals_by_Amounts(CompanyName='Sales_Totals_by_Amounts-29251037',OrderID=29251037)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CompanyName": "Sales_Totals_by_Amounts-29251037",
+  "OrderID": 29251037,
+  "SaleAmount": 741548035704911.6,
+  "ShippedDate": "2010-03-10T00:00:00.000Z"
+}
+
+
+### Sales_Totals_by_Amounts
+# @name Sales_Totals_by_Amounts_DELETE
+DELETE {{server}}/odata/v4/northwind/Sales_Totals_by_Amounts(CompanyName='Sales_Totals_by_Amounts-29251037',OrderID=29251037)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Summary_of_Sales_by_Quarters
+# @name Summary_of_Sales_by_Quarters_GET
+GET {{server}}/odata/v4/northwind/Summary_of_Sales_by_Quarters
+Authorization: Basic {{username}}:{{password}}
+
+
+### Summary_of_Sales_by_Quarters
+# @name Summary_of_Sales_by_Quarters_POST
+POST {{server}}/odata/v4/northwind/Summary_of_Sales_by_Quarters
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 15949029,
+  "ShippedDate": "2002-12-06T00:00:00.000Z",
+  "Subtotal": 777992540936792.9
+}
+
+
+### Summary_of_Sales_by_Quarters
+# @name Summary_of_Sales_by_Quarters_PATCH
+PATCH {{server}}/odata/v4/northwind/Summary_of_Sales_by_Quarters/15949029
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 15949029,
+  "ShippedDate": "2002-12-06T00:00:00.000Z",
+  "Subtotal": 777992540936792.9
+}
+
+
+### Summary_of_Sales_by_Quarters
+# @name Summary_of_Sales_by_Quarters_DELETE
+DELETE {{server}}/odata/v4/northwind/Summary_of_Sales_by_Quarters/15949029
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Summary_of_Sales_by_Years
+# @name Summary_of_Sales_by_Years_GET
+GET {{server}}/odata/v4/northwind/Summary_of_Sales_by_Years
+Authorization: Basic {{username}}:{{password}}
+
+
+### Summary_of_Sales_by_Years
+# @name Summary_of_Sales_by_Years_POST
+POST {{server}}/odata/v4/northwind/Summary_of_Sales_by_Years
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 31447978,
+  "ShippedDate": "2014-03-06T00:00:00.000Z",
+  "Subtotal": 202031894185885.88
+}
+
+
+### Summary_of_Sales_by_Years
+# @name Summary_of_Sales_by_Years_PATCH
+PATCH {{server}}/odata/v4/northwind/Summary_of_Sales_by_Years/31447978
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "OrderID": 31447978,
+  "ShippedDate": "2014-03-06T00:00:00.000Z",
+  "Subtotal": 202031894185885.88
+}
+
+
+### Summary_of_Sales_by_Years
+# @name Summary_of_Sales_by_Years_DELETE
+DELETE {{server}}/odata/v4/northwind/Summary_of_Sales_by_Years/31447978
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}

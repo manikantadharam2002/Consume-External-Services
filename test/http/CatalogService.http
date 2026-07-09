@@ -1,0 +1,142 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Products
+# @name Products_GET
+GET {{server}}/odata/v4/catalog/Products
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products
+# @name Products_POST
+POST {{server}}/odata/v4/catalog/Products
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 203678,
+  "ProductName": "Mobile Phone",
+  "SupplierID": 39,
+  "CategoryID": 42,
+  "QuantityPerUnit": "tityPerUnit-20367268",
+  "UnitPrice": 879719458708721.4,
+  "UnitsInStock": 77,
+  "UnitsOnOrder": 10,
+  "ReorderLevel": 68,
+  "Discontinued": true,
+  "Category": {
+    "CategoryID": 27758444
+  },
+  "Supplier": {
+    "SupplierID": 5327872
+  }
+}
+
+
+### Products
+# @name Products_PATCH
+PATCH {{server}}/odata/v4/catalog/Products/20367268
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 20367268,
+  "ProductName": "ProductName-20367268",
+  "SupplierID": 39,
+  "CategoryID": 42,
+  "QuantityPerUnit": "tityPerUnit-20367268",
+  "UnitPrice": 879719458708721.4,
+  "UnitsInStock": 12,
+  "UnitsOnOrder": 10,
+  "ReorderLevel": 68,
+  "Discontinued": true,
+  "Category": {
+    "CategoryID": 27758444
+  },
+  "Supplier": {
+    "SupplierID": 5327872
+  }
+}
+
+
+### Products
+# @name Products_DELETE
+DELETE {{server}}/odata/v4/catalog/Products/20367268
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Categories
+# @name Categories_GET
+GET {{server}}/odata/v4/catalog/Categories
+Authorization: Basic {{username}}:{{password}}
+
+
+### Categories
+# @name Categories_POST
+POST {{server}}/odata/v4/catalog/Categories
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryID": 27758444,
+  "CategoryName": "ryName-27758444",
+  "Description": "Description-27758444"
+}
+
+
+### Categories
+# @name Categories_PATCH
+PATCH {{server}}/odata/v4/catalog/Categories/27758444
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "CategoryID": 27758444,
+  "CategoryName": "ryName-27758444",
+  "Description": "Description-27758444"
+}
+
+
+### Categories
+# @name Categories_DELETE
+DELETE {{server}}/odata/v4/catalog/Categories/27758444
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### CreateProduct
+# @name CreateProduct_POST
+POST {{server}}/odata/v4/catalog/CreateProduct
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductName": "ProductName-20318002",
+  "UnitPrice": 4731058.84
+}
+
+
+### UpdateProduct
+# @name UpdateProduct_POST
+POST {{server}}/odata/v4/catalog/UpdateProduct
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 17,
+  "ProductName": "ProductName-23199860"
+}
+
+
+### DeleteProduct
+# @name DeleteProduct_POST
+POST {{server}}/odata/v4/catalog/DeleteProduct
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ProductID": 96
+}
